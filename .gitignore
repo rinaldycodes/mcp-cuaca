@@ -1,0 +1,100 @@
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============================================
+# ENVIRONMENT
+# ============================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# ============================================
+# CACHE
+# ============================================
+cache/*
+!cache/weather-cache.js
+*.cache
+*.cache.json
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ============================================
+# LOGS
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================
+# BUILD
+# ============================================
+dist/
+build/
+*.tsbuildinfo
+*.tgz
+
+# ============================================
+# OS
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ============================================
+# IDE
+# ============================================
+.idea/
+.vscode/*
+!.vscode/mcp.json
+*.code-workspace
+.vscode-test/
+
+# ============================================
+# TEST
+# ============================================
+coverage/
+.nyc_output/
+*.lcov
+
+# ============================================
+# MCP SPECIFIC
+# ============================================
+# Cache data
+weather-cache.json
+forecast-cache.json
+*.mcp-cache
+
+
+# ============================================
+# MISC
+# ============================================
+*.bak
+*.orig
+*.rej
+*.tmp
+*.temp
+temp/
+tmp/
+npm-debug.log
+yarn-error.log
+.DS_Store
